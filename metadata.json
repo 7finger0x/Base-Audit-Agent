@@ -1,0 +1,5 @@
+{
+  "name": "Base Audit Agent",
+  "description": "Automated, self-service audit platform for Base ecosystem Mini-Apps and AI Agents using x402 micropayments.",
+  "requestFramePermissions": []
+}
